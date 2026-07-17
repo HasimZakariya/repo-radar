@@ -7,7 +7,7 @@ No dependencies — Python 3.8+ stdlib only.
 ## Install
 
 ```bash
-curl -o ~/bin/repo-radar https://raw.githubusercontent.com/<you>/repo-radar/main/repo_radar.py
+curl -o ~/bin/repo-radar https://raw.githubusercontent.com/HasimZakariya/repo-radar/main/repo_radar.py
 chmod +x ~/bin/repo-radar
 ```
 
